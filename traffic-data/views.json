@@ -1,7 +1,7 @@
 {
-  "all_time_total_views": 205,
-  "all_time_unique_visitors_est": 103,
-  "last_updated": "2026-11-29T05:40:40Z",
+  "all_time_total_views": 206,
+  "all_time_unique_visitors_est": 104,
+  "last_updated": "2026-11-30T06:15:13Z",
   "views": [
     {
       "timestamp": "2026-10-22T00:00:00Z",
@@ -187,6 +187,11 @@
       "timestamp": "2026-11-27T00:00:00Z",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-11-28T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ]
 }
