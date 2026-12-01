@@ -1,7 +1,7 @@
 {
-  "all_time_total_clones": 505,
-  "all_time_unique_cloners_est": 252,
-  "last_updated": "2026-11-30T06:15:14Z",
+  "all_time_total_clones": 522,
+  "all_time_unique_cloners_est": 264,
+  "last_updated": "2026-12-01T14:20:51Z",
   "clones": [
     {
       "timestamp": "2026-10-22T00:00:00Z",
@@ -192,6 +192,16 @@
       "timestamp": "2026-11-28T00:00:00Z",
       "count": 17,
       "uniques": 11
+    },
+    {
+      "timestamp": "2026-11-29T00:00:00Z",
+      "count": 5,
+      "uniques": 3
+    },
+    {
+      "timestamp": "2026-11-30T00:00:00Z",
+      "count": 12,
+      "uniques": 9
     }
   ]
 }
