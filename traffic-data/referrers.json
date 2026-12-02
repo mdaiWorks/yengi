@@ -6,8 +6,8 @@
   },
   {
     "referrer": "reddit.com",
-    "count": 12,
-    "uniques": 12
+    "count": 13,
+    "uniques": 13
   },
   {
     "referrer": "Google",
@@ -30,17 +30,17 @@
     "uniques": 2
   },
   {
+    "referrer": "t.co",
+    "count": 2,
+    "uniques": 2
+  },
+  {
     "referrer": "hn.algolia.com",
     "count": 1,
     "uniques": 1
   },
   {
     "referrer": "huggingface.co",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "referrer": "t.co",
     "count": 1,
     "uniques": 1
   },
