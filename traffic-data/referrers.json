@@ -6,8 +6,8 @@
   },
   {
     "referrer": "reddit.com",
-    "count": 13,
-    "uniques": 13
+    "count": 14,
+    "uniques": 14
   },
   {
     "referrer": "Google",
@@ -25,12 +25,12 @@
     "uniques": 6
   },
   {
-    "referrer": "news.ycombinator.com",
-    "count": 2,
-    "uniques": 2
+    "referrer": "t.co",
+    "count": 6,
+    "uniques": 6
   },
   {
-    "referrer": "t.co",
+    "referrer": "news.ycombinator.com",
     "count": 2,
     "uniques": 2
   },

@@ -1,16 +1,16 @@
 # 📊 Yengi - Tüm Zamanlar Trafik ve İndirme Raporu
-> *Son Güncelleme: 2026-12-02 20:08 UTC*
+> *Son Güncelleme: 2026-12-03 23:49 UTC*
 
 ## 📈 Genel Özet (All-Time Totals)
-- **Toplam EXE İndirme:** `152`
-- **Takip Edilen Toplam Görüntülenme (Views):** `220`
-- **Takip Edilen Toplam Git Clone:** `526`
+- **Toplam EXE İndirme:** `153`
+- **Takip Edilen Toplam Görüntülenme (Views):** `225`
+- **Takip Edilen Toplam Git Clone:** `537`
 
 ## 📦 Sürümlere Göre İndirmeler
 | Sürüm | Dosya | İndirme Sayısı |
 | :--- | :--- | :--- |
 | **v2.0.3** | `Yengi_Setup_v2.0.3.exe` | **58** |
-| **v2.0.2** | `Yengi_Setup_v2.0.2.exe` | **44** |
+| **v2.0.2** | `Yengi_Setup_v2.0.2.exe` | **45** |
 | **v2.0.1** | `Yengi_Setup_v2.0.1.exe` | **14** |
 | **v2.0.0** | `Yengi_Setup_v2.0.0.exe` | **2** |
 | **v1.16** | `Yengi_Setup_v1.16.exe` | **7** |
@@ -24,12 +24,12 @@
 | Kaynak (Referrer) | Görüntülenme | Tekil Ziyaretçi |
 | :--- | :--- | :--- |
 | github.com | 14 | 4 |
-| reddit.com | 13 | 13 |
+| reddit.com | 14 | 14 |
 | Google | 8 | 7 |
 | yandex.ru | 6 | 1 |
 | com.reddit.frontpage | 6 | 6 |
+| t.co | 6 | 6 |
 | news.ycombinator.com | 2 | 2 |
-| t.co | 2 | 2 |
 | hn.algolia.com | 1 | 1 |
 | huggingface.co | 1 | 1 |
 | old.reddit.com | 1 | 1 |
@@ -37,6 +37,7 @@
 ## 📅 Günlük Trafik (Son 14 Gün)
 | Tarih | Görüntülenme (Views) | Tekil Ziyaretçi | Clone | Tekil Cloner |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | 5 | 5 | 11 | 6 |
 | 2026-12-01 | 7 | 4 | 4 | 3 |
 | 2026-11-30 | 6 | 4 | 12 | 9 |
 | 2026-11-29 | 1 | 1 | 5 | 3 |
@@ -50,4 +51,3 @@
 | 2026-11-21 | 4 | 3 | 33 | 19 |
 | 2026-11-20 | 2 | 1 | 3 | 2 |
 | 2026-11-19 | 4 | 2 | 14 | 11 |
-| 2026-11-18 | 0 | 0 | 8 | 6 |
