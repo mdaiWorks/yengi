@@ -1,13 +1,13 @@
 [
   {
+    "referrer": "reddit.com",
+    "count": 15,
+    "uniques": 15
+  },
+  {
     "referrer": "github.com",
     "count": 14,
     "uniques": 4
-  },
-  {
-    "referrer": "reddit.com",
-    "count": 14,
-    "uniques": 14
   },
   {
     "referrer": "Google",
