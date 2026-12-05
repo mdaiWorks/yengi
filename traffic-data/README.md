@@ -1,16 +1,16 @@
 # 📊 Yengi - Tüm Zamanlar Trafik ve İndirme Raporu
-> *Son Güncelleme: 2026-12-04 12:58 UTC*
+> *Son Güncelleme: 2026-12-05 06:03 UTC*
 
 ## 📈 Genel Özet (All-Time Totals)
-- **Toplam EXE İndirme:** `153`
-- **Takip Edilen Toplam Görüntülenme (Views):** `227`
-- **Takip Edilen Toplam Git Clone:** `574`
+- **Toplam EXE İndirme:** `154`
+- **Takip Edilen Toplam Görüntülenme (Views):** `228`
+- **Takip Edilen Toplam Git Clone:** `597`
 
 ## 📦 Sürümlere Göre İndirmeler
 | Sürüm | Dosya | İndirme Sayısı |
 | :--- | :--- | :--- |
 | **v2.0.3** | `Yengi_Setup_v2.0.3.exe` | **58** |
-| **v2.0.2** | `Yengi_Setup_v2.0.2.exe` | **45** |
+| **v2.0.2** | `Yengi_Setup_v2.0.2.exe` | **46** |
 | **v2.0.1** | `Yengi_Setup_v2.0.1.exe` | **14** |
 | **v2.0.0** | `Yengi_Setup_v2.0.0.exe` | **2** |
 | **v1.16** | `Yengi_Setup_v1.16.exe` | **7** |
@@ -37,6 +37,7 @@
 ## 📅 Günlük Trafik (Son 14 Gün)
 | Tarih | Görüntülenme (Views) | Tekil Ziyaretçi | Clone | Tekil Cloner |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-04 | 1 | 1 | 23 | 13 |
 | 2026-12-03 | 2 | 2 | 37 | 18 |
 | 2026-12-02 | 5 | 5 | 11 | 6 |
 | 2026-12-01 | 7 | 4 | 4 | 3 |
@@ -50,4 +51,3 @@
 | 2026-11-23 | 8 | 8 | 15 | 8 |
 | 2026-11-22 | 31 | 18 | 7 | 5 |
 | 2026-11-21 | 4 | 3 | 33 | 19 |
-| 2026-11-20 | 2 | 1 | 3 | 2 |
