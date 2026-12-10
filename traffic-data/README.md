@@ -1,5 +1,5 @@
 # 📊 Yengi - Tüm Zamanlar Trafik ve İndirme Raporu
-> *Son Güncelleme: 2026-12-09 09:43 UTC*
+> *Son Güncelleme: 2026-12-10 13:02 UTC*
 
 ## 📈 Genel Özet (All-Time Totals)
 - **Toplam EXE İndirme:** `0`
